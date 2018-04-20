@@ -26,3 +26,6 @@ Cons :
  - les annotations doivent être attachées à une série : problème potentiel pour choisir la série à laquelle rattacher l'annotation (ex. loadaverage -> load1 ?)
 
  - les annotations doivent correspondrent à une donnée de la série. Si la série n'a pas de donnée pour la valeur de x de l'annotation, cette dernière ne s'affiche pas. On peut tricher en cherchant le point le plus proche et en lui attribuant la même date.
+
+
+Un premier POC : https://bl.ocks.org/pgiraud/raw/498159e32b3d14a5702fc854cafcf272/
